@@ -7,3 +7,4 @@ Welcome to the msu_ovs wiki!
 4. Скрипт установки P4/ovs - https://raw.githubusercontent.com/P4-vSwitch/vagrant/master/setup-switch.sh
 5. PISCES - https://pisces.cs.princeton.edu/
 6. Схема сети
+7. Packetgen - https://github.com/pktgen/Pktgen-DPDK
