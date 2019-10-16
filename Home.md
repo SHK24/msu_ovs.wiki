@@ -8,3 +8,4 @@ Welcome to the msu_ovs wiki!
 5. PISCES - https://pisces.cs.princeton.edu/
 6. Схема сети
 7. Packetgen - https://github.com/pktgen/Pktgen-DPDK
+8. Примеры PKTGEN - https://github.com/P4-vSwitch/vagrant/tree/master/examples
