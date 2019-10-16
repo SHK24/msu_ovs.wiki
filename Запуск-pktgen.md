@@ -1,3 +1,5 @@
+/etc/default/grub CMDLINE_LINUX isolcpus=2-3
+
 sudo ./pktgen -c 0x3 -n 4 -- -P -m "1.0" -f /home/examples/vagrant/examples/l2_switch/generator.pkt
 
 *   -c COREMASK         Hexadecimal bitmask of cores to run on
