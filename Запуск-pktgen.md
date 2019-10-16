@@ -1,4 +1,6 @@
+Запихать в скрипт
 /etc/default/grub CMDLINE_LINUX isolcpus=2-3
+update-grub
 
 sudo ./pktgen -c 0x3 -n 4 -- -P -m "1.0" -f /home/examples/vagrant/examples/l2_switch/generator.pkt
 
