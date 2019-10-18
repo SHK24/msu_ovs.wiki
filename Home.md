@@ -11,3 +11,4 @@ Welcome to the msu_ovs wiki!
 7. [Packetgen](https://github.com/pktgen/Pktgen-DPDK)
 8. [Примеры PKTGEN](https://github.com/P4-vSwitch/vagrant/tree/master/examples)
 9. Запуск скриптов pktgen
+10. [PI](https://github.com/p4lang/PI)
