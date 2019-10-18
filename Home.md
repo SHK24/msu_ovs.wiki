@@ -12,3 +12,4 @@ Welcome to the msu_ovs wiki!
 8. [Примеры PKTGEN](https://github.com/P4-vSwitch/vagrant/tree/master/examples)
 9. Запуск скриптов pktgen
 10. [PI](https://github.com/p4lang/PI)
+11. [Automake Options](https://www.gnu.org/software/automake/manual/html_node/List-of-Automake-options.html)
